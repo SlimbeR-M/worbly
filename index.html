@@ -7,7 +7,22 @@
     <title>Worbly</title>
   </head>
   <body>
-    <main id="app"></main>
+    <main id="app">
+      <p id="spanish-verb">Verb</p>
+      <form class="verb-form">
+        <label class="verb-form__label" for="base-form">Base Form:</label>
+        <input type="text" class="verb-form__input" autocomplete="off" id="base-form" name="baseForm">
+
+        <label class="verb-form__label" for="past-tense">Past Tense:</label>
+        <input type="text" class="verb-form__input" autocomplete="off" id="past-tense" name="pastTense">
+
+        <label class="verb-form__label" for="past-participle">Past Participle:</label>
+        <input type="text" class="verb-form__input" autocomplete="off" id="past-participle" name="pastParticiple">
+
+        <button type="submit" class="verb-form__button">Revisar</button>
+      </form>
+      <div id="card"></div>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
