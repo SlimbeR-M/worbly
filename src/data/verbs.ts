@@ -16,7 +16,7 @@ export const verbs:Verb[] = [
     {
         spanish: "ser",
         baseForm: "be",
-        pastTense: "was,were",
+        pastTense: ["was","were"],
         pastParticiple: "been"
     },
     {
